@@ -1,6 +1,30 @@
 {
   "anime": [
     {
+      "name": "Ragnarok: La animación",
+      "year": "2004",
+      "genre": "Acción, Aventura, Ciencia ficción",
+      "specificGenre": "Acción, Aventura, Ciencia ficción",
+      "originalGenre": "Acción, Aventura, Ciencia ficción",
+      "type": "Anime",
+      "imagen_url": "https://i.8upload.com/image/72c105220339c56d/poster-tmdb-ragnarok-la-animaci-n.jpg",
+      "imagen": "https://i.8upload.com/image/72c105220339c56d/poster-tmdb-ragnarok-la-animaci-n.jpg",
+      "url": "https://animezoneesp.foroactivo.com/t4512-activo-ragnarok-la-animacion-2004-tri-audio-26-26-webdl-rip-976x720-360mb-475mb-mega-ver-online",
+      "href": "/t4512-activo-ragnarok-la-animacion-2004-tri-audio-26-26-webdl-rip-976x720-360mb-475mb-mega-ver-online",
+      "rentry_url": "https://rentry.co/k3c36z95",
+      "sinopsis": "Recuperándose emocionalmente de la muerte de su hermano Keough, el acólito Yufa y su amigo de la niñez, el espadachín Roan, parten en un viaje atraves del reino Rune-Midgard. Adaptación al anime de un manga coreano escrito por Richard Knaak, y que dió lugar también a un famoso videojuego para PC, el MMORPG \"Ragnarok Online\".",
+      "confianza": 1.0,
+      "ficha_tecnica": {
+        "idioma": "Castellano, Japonés, Inglés",
+        "subtitulos": "Inglés",
+        "formato": "MKV",
+        "calidad": "WebDL-Rip",
+        "resolucion": "976x720",
+        "peso": "360MB/475MB",
+        "episodios": "T1 26/26"
+      }
+    },
+    {
       "name": "Offside",
       "year": "2001",
       "genre": "Deportes, Drama",
@@ -50304,6 +50328,54 @@
     }
   ],
   "series": [
+    {
+      "name": "Pippi Calzaslargas",
+      "year": "1969",
+      "genre": "Comedia, Drama, Infantil",
+      "specificGenre": "Comedia, Drama, Infantil",
+      "originalGenre": "Comedia, Drama, Infantil",
+      "type": "Series",
+      "imagen_url": "https://i.8upload.com/image/d0a8791c449c371c/poster-tmdb-pippi-calzaslargas.jpg",
+      "imagen": "https://i.8upload.com/image/d0a8791c449c371c/poster-tmdb-pippi-calzaslargas.jpg",
+      "url": "https://animezoneesp.foroactivo.com/t4509-activo-pippi-calzaslargas-1969-castellano-21-21-dvd-rip-512x384-215mb-240mb-mega-ver-online",
+      "href": "/t4509-activo-pippi-calzaslargas-1969-castellano-21-21-dvd-rip-512x384-215mb-240mb-mega-ver-online",
+      "rentry_url": "https://rentry.co/f3vzmywr",
+      "sinopsis": "Pippi es una niña de nueve años, con largas coletas y espíritu libre a la que le suceden mil y una aventuras. Tiene algunos pequeños poderes, vive con un mono y un caballo, no tiene nadie a quien dar cuentas y sus mejores amigos son Tommy y Annika, dos niños de su edad que asisten fascinados al estallido de libertad y diversión que supone estar con Pippi.",
+      "confianza": 1.0,
+      "ficha_tecnica": {
+        "idioma": "Castellano",
+        "subtitulos": "Ninguno",
+        "formato": "AVI",
+        "calidad": "DVD-Rip",
+        "resolucion": "512x384",
+        "peso": "215MB/240MB",
+        "episodios": "T1 21/21"
+      }
+    },
+    {
+      "name": "Parker Lewis Nunca Pierde",
+      "year": "1990",
+      "genre": "Comedia",
+      "specificGenre": "Comedia",
+      "originalGenre": "Comedia",
+      "type": "Series",
+      "imagen_url": "https://i.8upload.com/image/cdea548930d60d65/poster-tmdb-parker-lewis-nunca-pierde.jpg",
+      "imagen": "https://i.8upload.com/image/cdea548930d60d65/poster-tmdb-parker-lewis-nunca-pierde.jpg",
+      "url": "https://animezoneesp.foroactivo.com/t4507-activo-parker-lewis-nunca-pierde-1990-castellano-51-51-tv-rip-608x448-185mb-220mb-mega-ver-online",
+      "href": "/t4507-activo-parker-lewis-nunca-pierde-1990-castellano-51-51-tv-rip-608x448-185mb-220mb-mega-ver-online",
+      "rentry_url": "https://rentry.co/v43mpvfw",
+      "sinopsis": "Parker Lewis es un chico muy popular en su instituto, pero se rodea de unos estrafalarios compañeros: un empollón con gafas de culo de vaso y un rockero incombustible",
+      "confianza": 1.0,
+      "ficha_tecnica": {
+        "idioma": "Castellano",
+        "subtitulos": "Ninguno",
+        "formato": "AVI",
+        "calidad": "TV-RIP",
+        "resolucion": "608x448",
+        "peso": "185MB/220MB",
+        "episodios": "T1 26/26, T2 25/25"
+      }
+    },
     {
       "name": "Los Aurones",
       "year": "1987",
