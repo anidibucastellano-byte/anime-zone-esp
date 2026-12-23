@@ -1,6 +1,30 @@
 {
   "anime": [
     {
+      "name": "Chainsmoker Cat",
+      "year": "2026",
+      "genre": "Comedia",
+      "specificGenre": "Comedia",
+      "originalGenre": "Comedia",
+      "type": "Anime",
+      "imagen_url": "https://i.8upload.com/image/869b436176197f29/poster_tmdb_chainsmoker_cat.jpg",
+      "imagen": "https://i.8upload.com/image/869b436176197f29/poster_tmdb_chainsmoker_cat.jpg",
+      "url": "https://animezoneesp.foroactivo.com/t4760-activo-chainsmoker-cat-2026-dual-audio-12-12-webdl-rip-1920x1080-260mb-420mb-mega-ver-online",
+      "href": "/t4760-activo-chainsmoker-cat-2026-dual-audio-12-12-webdl-rip-1920x1080-260mb-420mb-mega-ver-online",
+      "rentry_url": "https://rentry.co/f9oxdwa2",
+      "sinopsis": "En un mundo donde los humanos y los hombres bestia coexisten, Yanineko es un gato antropomórfico que encarna el concepto del perdedor absoluto: no tiene dinero, carece de habilidades básicas para la vida y ha cambiado la moral y los modales por un paquete de cigarrillos. Entre el olor a nicotina, la suciedad y una pereza inamovible, pasa sus días exhalando humo y divagando sobre la nada.",
+      "confianza": 1.0,
+      "ficha_tecnica": {
+        "idioma": "Castellano, Japonés",
+        "subtitulos": "Español",
+        "formato": "MKV",
+        "calidad": "WebDL-Rip",
+        "resolucion": "1920x1080",
+        "peso": "260MB/420MB",
+        "episodios": "T1 12/12"
+      }
+    },
+    {
       "name": "Tengen Toppa Gurren-Lagann",
       "year": "2007",
       "genre": "Acción, Aventura",
@@ -15055,6 +15079,54 @@
     }
   ],
   "dibujos": [
+    {
+      "name": "La Telaraña de Charlotte",
+      "year": "2025",
+      "genre": "Drama, Infantil",
+      "specificGenre": "Drama, Infantil",
+      "originalGenre": "Drama, Infantil",
+      "type": "Dibujos",
+      "imagen_url": "https://i.8upload.com/image/988633e0876e9bee/poster_tmdb_la_telara_a_de_charlotte.jpg",
+      "imagen": "https://i.8upload.com/image/988633e0876e9bee/poster_tmdb_la_telara_a_de_charlotte.jpg",
+      "url": "https://animezoneesp.foroactivo.com/t4762-activo-la-telarana-de-charlotte-miniserie-2025-dual-audio-03-03-webdl-rip-1920x1080-940mb-980mb-mega-ver-online",
+      "href": "/t4762-activo-la-telarana-de-charlotte-miniserie-2025-dual-audio-03-03-webdl-rip-1920x1080-940mb-980mb-mega-ver-online",
+      "rentry_url": "https://rentry.co/u6st7ta8",
+      "sinopsis": "Cuando el cerdo de granja Wilbur se entera de que lo están criando para el matadero, la araña de granero Charlotte escribe mensajes en su tela para convencer al granjero de que lo deje vivir.",
+      "confianza": 1.0,
+      "ficha_tecnica": {
+        "idioma": "Castellano, Inglés",
+        "subtitulos": "Inglés",
+        "formato": "MKV",
+        "calidad": "WebDL-Rip",
+        "resolucion": "1920x1080",
+        "peso": "940MB/980MB",
+        "episodios": "T1 3/3"
+      }
+    },
+    {
+      "name": "La buena vida",
+      "year": "2026",
+      "genre": "Comedia",
+      "specificGenre": "Comedia",
+      "originalGenre": "Comedia",
+      "type": "Dibujos",
+      "imagen_url": "https://i.8upload.com/image/1f1bbf418b17f83a/poster_tmdb_la_buena_vida.jpg",
+      "imagen": "https://i.8upload.com/image/1f1bbf418b17f83a/poster_tmdb_la_buena_vida.jpg",
+      "url": "https://animezoneesp.foroactivo.com/t4761-activo-la-buena-vida-2026-dual-audio-08-08-webdl-rip-1920x1080-300mb-395mb-mega-ver-online",
+      "href": "/t4761-activo-la-buena-vida-2026-dual-audio-08-08-webdl-rip-1920x1080-300mb-395mb-mega-ver-online",
+      "rentry_url": "https://rentry.co/8fhvecq5",
+      "sinopsis": "En una empresa de comida ecológica de Londres, dos grandes amigos sin blanca se meten en líos disparatados mientras tratan de ascender en el trabajo y encontrar el amor.",
+      "confianza": 1.0,
+      "ficha_tecnica": {
+        "idioma": "Castellano, Inglés",
+        "subtitulos": "Español, Inglés",
+        "formato": "MKV",
+        "calidad": "WebDL-Rip",
+        "resolucion": "1920x1080",
+        "peso": "300MB/395MB",
+        "episodios": "T1 8/8"
+      }
+    },
     {
       "name": "Pretzel y sus cachorros",
       "year": "2022",
@@ -55148,17 +55220,17 @@
     },
     {
       "name": "Kingdom",
-      "year": "2019",
-      "genre": "Acción, Aventura, Bélica, Historia, Fantasía",
-      "specificGenre": "Acción, Aventura, Bélica, Historia, Fantasía",
-      "originalGenre": "Acción, Aventura, Bélica, Historia, Fantasía",
+      "year": 2019,
+      "genre": "Drama, Misterio",
+      "specificGenre": "Drama, Misterio",
+      "originalGenre": "Drama, Misterio",
       "type": "Series",
-      "imagen_url": "https://i.8upload.com/image/4e0dc8c8fa9f07b7/poster-tmdb-kingdom.jpg",
+      "imagen_url": "https://i.8upload.com/image/0a989cb0261df86d/poster_tmdb_kingdom.jpg",
       "imagen": "https://i.8upload.com/image/4e0dc8c8fa9f07b7/poster-tmdb-kingdom.jpg",
       "url": "https://animezoneesp.foroactivo.com/t4196-activo-kingdom-2019-dual-audio-12-12-webdl-rip-1920x1080-595mb-142gb-mega-ver-online",
       "href": "/t4196-activo-kingdom-2019-dual-audio-12-12-webdl-rip-1920x1080-595mb-142gb-mega-ver-online",
       "rentry_url": "https://rentry.co/9hqbn4n2",
-      "sinopsis": "Ubicado en la dinastía Qin durante el período de los estados en guerra en la antigua China. Shin era un huérfano de guerra. Sueña con convertirse en un gran general. Shin tiene un encuentro fatídico con el joven rey Eisei. El rey Eisei tiene como objetivo unificar a toda China.",
+      "sinopsis": "Un apocalipsis zombie en la era de la dinastía medieval Joseon. El Príncipe Heredero de Joseon investiga una misteriosa enfermedad epidémica y descubre una cruel verdad que amenaza al país.",
       "confianza": 1.0,
       "ficha_tecnica": {
         "idioma": "Castellano, Coreano",
