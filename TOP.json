@@ -15200,6 +15200,29 @@
   ],
   "dibujos": [
     {
+      "name": "Las Tortugas Ninja",
+      "year": 1987,
+      "genre": "Acción, Aventura, Infantil",
+      "specificGenre": "Acción, Aventura, Infantil",
+      "originalGenre": "Acción, Aventura, Infantil",
+      "type": "Dibujos",
+      "imagen_url": "https://i.8upload.com/image/3e3d571db5fdee83/poster_tmdb_las_tortugas_ninja.jpg",
+      "imagen": "https://i.8upload.com/image/3e3d571db5fdee83/poster_tmdb_las_tortugas_ninja.jpg",
+      "url": "https://animezoneesp.foroactivo.com/t580-activo-las-tortugas-ninja-1987-tri-audio-193-193-iaupscale-rip-1440x1080-275mb-560mb-mega-ver-online",
+      "href": "/t580-activo-las-tortugas-ninja-1987-tri-audio-193-193-iaupscale-rip-1440x1080-275mb-560mb-mega-ver-online",
+      "rentry_url": "https://rentry.co/f9m5x2sb",
+      "sinopsis": "Son grandes, son verdes, son auténticas máquinas de combate y les encanta la pizza.... ¡Son las Tortugas Ninja!  Michelangelo, Leonardo, Raphael y Donatello son los nombres de estas jóvenes tortugas mutantes entrenadas por el maestro Astilla, un maestro ninja mutado a rata que les enseñó todo tipo de técnicas de combate desde que eran pequeños.  Juntos luchan contra el mal y contra su archienemigo, el malvado Despedazador.",
+      "confianza": 0.8,
+      "ficha_tecnica": {
+        "idioma": "Castellano, Catalán, Inglés",
+        "subtitulos": "Inglés, Catalán",
+        "calidad": "IAUpScale-Rip",
+        "resolucion": "1440x1080",
+        "formato": "MKV",
+        "peso": "275MB/560MB"
+      }
+    },
+    {
       "name": "Ben 10",
       "year": 2016,
       "genre": "Ciencia ficción, Fantasía, Acción, Aventura, Comedia, Infantil",
@@ -16537,29 +16560,6 @@
         "resolucion": "640x480",
         "peso": "10MB/80MB",
         "episodios": "T1 9/78"
-      }
-    },
-    {
-      "name": "Las Tortugas Ninja",
-      "year": 1987,
-      "genre": "Acción, Aventura, Comedia, Infantil",
-      "specificGenre": "Acción, Aventura, Comedia, Infantil",
-      "originalGenre": "Acción, Aventura, Comedia, Infantil",
-      "type": "Dibujos",
-      "imagen_url": "https://i.8upload.com/image/82952950c2996d07/manual-las-20tortugas-20ninja-201987.jpg",
-      "imagen": "https://i.8upload.com/image/82952950c2996d07/manual-las-20tortugas-20ninja-201987.jpg",
-      "url": "https://animezoneesp.foroactivo.com/t580-activo-las-tortugas-ninja-1987-castellano-193-193-varios-rip-1440x1080-65-985-mb-mega-ver-online?highlight=Tortugas+ninja",
-      "href": "/t580-activo-las-tortugas-ninja-1987-castellano-193-193-varios-rip-1440x1080-65-985-mb-mega-ver-online?highlight=Tortugas+ninja",
-      "rentry_url": "https://rentry.co/o73cxd5m",
-      "sinopsis": "Son grandes, son verdes, son auténticas máquinas de combate y les encanta la pizza.... ¡Son las Tortugas Ninja!  Michelangelo, Leonardo, Raphael y Donatello son los nombres de estas jóvenes tortugas mutantes entrenadas por el maestro Astilla, un maestro ninja mutado a rata que les enseñó todo tipo de técnicas de combate desde que eran pequeños.  Juntos luchan contra el mal y contra su archienemigo, el malvado Despedazador.",
-      "confianza": 0.8,
-      "ficha_tecnica": {
-        "idioma": "Castellano",
-        "subtitulos": "Ninguno",
-        "calidad": "IAUpScale-Rip",
-        "resolucion": "1440x1080",
-        "formato": "MKV",
-        "peso": "65/985 MB"
       }
     },
     {
@@ -33941,6 +33941,52 @@
     }
   ],
   "peliculas": [
+    {
+      "name": "17 otra vez",
+      "year": "2009",
+      "genre": "Comedia, Fantasía",
+      "specificGenre": "Comedia, Fantasía",
+      "originalGenre": "Comedia, Fantasía",
+      "type": "Película",
+      "imagen_url": "https://i.8upload.com/image/db6935c5539abf5f/poster_tmdb_17_otra_vez.jpg",
+      "imagen": "https://i.8upload.com/image/db6935c5539abf5f/poster_tmdb_17_otra_vez.jpg",
+      "url": "https://animezoneesp.foroactivo.com/t4805-activo-17-otra-vez-2009-dual-audio-web-dl-1920x800-406gb-mega-ver-online",
+      "href": "/t4805-activo-17-otra-vez-2009-dual-audio-web-dl-1920x800-406gb-mega-ver-online",
+      "rentry_url": "https://rentry.co/b35owoyb",
+      "sinopsis": "A los 35 años, Mike no ha alcanzado el éxito que todos preveían cuando en el instituto era la estrella del equipo de baloncesto y el que ligaba con las chicas más guapas. Después de 18 años vendiendo productos farmacéuticos no ha conseguido ascender en el trabajo, no tiene buena relación con sus dos hijos y se acaba de separar de su mujer. Una noche de tormenta, Mike ve al que fuera bedel de su instituto a punto de lanzarse desde un puente. Detiene entonces su coche para evitar el suicidio, pero cuando llega al puente, el hombre ha desaparecido y él cae al río. Cuando a la mañana siguiente, llega a casa de su amigo Ned, se da cuenta de que ha vuelto a ser un adolescente de 17 años.",
+      "confianza": 1.0,
+      "ficha_tecnica": {
+        "idioma": "Castellano, Inglés",
+        "subtitulos": "Español",
+        "formato": "MKV",
+        "calidad": "WEB-DL",
+        "resolucion": "1920x800",
+        "peso": "4,06GB"
+      }
+    },
+    {
+      "name": "Hook: El capitán Garfio",
+      "year": "1991",
+      "genre": "Aventura, Fantasía, Comedia, Infantil",
+      "specificGenre": "Aventura, Fantasía, Comedia, Infantil",
+      "originalGenre": "Aventura, Fantasía, Comedia, Infantil",
+      "type": "Película",
+      "imagen_url": "https://i.8upload.com/image/bfcc08dbeea3df7c/poster_tmdb_hook_el_capit_n_garfio.jpg",
+      "imagen": "https://i.8upload.com/image/bfcc08dbeea3df7c/poster_tmdb_hook_el_capit_n_garfio.jpg",
+      "url": "https://animezoneesp.foroactivo.com/t4804-activo-hook-el-capitan-garfio-1991-dual-audio-bd-rip-1920x800-721gb-mega-ver-online",
+      "href": "/t4804-activo-hook-el-capitan-garfio-1991-dual-audio-bd-rip-1920x800-721gb-mega-ver-online",
+      "rentry_url": "https://rentry.co/hz3wciq3",
+      "sinopsis": "Peter Pan es un prestigioso abogado y tiene una encantadora familia, pero ha perdido el contacto con algo maravilloso: su infancia. Sin embargo, cuando sus hijos son secuestrados por su antiguo enemigo, el Capitán Garfio, y llevados al País de Nunca Jamás, también él tendrá que viajar a ese reino encantado, donde, con la ayuda de Campanilla, podrá recuperar no sólo a sus hijos, sino también al niño que un día fue.",
+      "confianza": 1.0,
+      "ficha_tecnica": {
+        "idioma": "Castellano, Inglés",
+        "subtitulos": "Español, Inglés",
+        "formato": "MKV",
+        "calidad": "BD-Rip",
+        "resolucion": "1920x800",
+        "peso": "7,21GB"
+      }
+    },
     {
       "name": "Teen Titans Go!꞉ Los Titans ven Space Jam",
       "year": "2021",
